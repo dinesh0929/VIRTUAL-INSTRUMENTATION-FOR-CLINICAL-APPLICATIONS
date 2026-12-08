@@ -2,7 +2,6 @@
 
 ##  Aim
 To find the sum of 'n' natural numbers using a WHILE loop in LabVIEW.
-
 ---
 
 ##  Tools Required
