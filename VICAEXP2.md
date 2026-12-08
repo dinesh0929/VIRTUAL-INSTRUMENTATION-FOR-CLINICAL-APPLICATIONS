@@ -35,7 +35,6 @@ To perform Boolean operations (AND, OR, XOR, NOT, NAND) using LabVIEW.
 
 <img width="1376" height="1376" alt="image" src="https://github.com/user-attachments/assets/f15a7ad8-c23d-463b-a673-fe65567e7a4e" />
 
-
 ---
 
 ##  Truth Tables
