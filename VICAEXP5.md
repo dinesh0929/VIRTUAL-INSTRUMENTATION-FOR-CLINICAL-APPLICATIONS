@@ -4,7 +4,6 @@
 To sort even numbers from a given set of numbers using a WHILE loop in an array in LabVIEW.
 
 ---
-
 ##  Tools Required
 - National Instruments LabVIEW (any version supporting basic VI creation)
 
