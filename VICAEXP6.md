@@ -2,7 +2,6 @@
 
 ##  Aim
 To find the maximum and minimum values (and their indices) from an array using LabVIEW.
-
 ---
 
 ##  Tools Required
