@@ -2,7 +2,6 @@
 
 ##  Aim
 To acquire and analyze an ECG signal using NI ELVIS Lab VIEW.
-
 ---
 
 ##  Tools Required
